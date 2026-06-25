@@ -39,5 +39,5 @@ Open `sales_data_analysis.ipynb` and run all cells.
 - Customer segmentation
 
 ## Author
-Veeresh S J
+VEERESH
 Data Analytics | Python | SQL | Power BI
